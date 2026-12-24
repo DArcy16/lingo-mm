@@ -31,12 +31,11 @@ const SITE_URL = "https://lingo-mm.vercel.app";
 export const metadata: Metadata = {
 	metadataBase: new URL(SITE_URL),
 	title: {
-		default:
-			"Lingo MM — Free Bilingual English Learning for Myanmar Learners (A1–C2)",
+		default: "Lingo MM — အင်္ဂလိပ်စာကို မြန်မာလို အခမဲ့လေ့လာပါ (A1–C2)",
 		template: "%s | Lingo MM",
 	},
 	description:
-		"Learn English from A1 to C2 with natural Myanmar explanations, 432 interactive lessons, 300 Daily Vocab packs (2,400 words), speaking practice, and a free 4-skill placement test.",
+		"မြန်မာလို ရှင်းလင်းလွယ်ကူစွာ အင်္ဂလိပ်စာ A1 မှ C2 အထိ အခမဲ့လေ့လာပါ — သင်ခန်းစာ ၄၃၂ ခု၊ နေ့စဉ်ဝေါဟာရ ၂,၄၀၀ လုံး၊ Speaking လေ့ကျင့်ခန်းနှင့် အဆင့်စစ်စာမေးပွဲတို့ ပါဝင်ပါသည်။",
 	keywords: [
 		"Lingo MM",
 		"Learn English Myanmar",
@@ -69,7 +68,7 @@ export const metadata: Metadata = {
 		alternateLocale: ["my_MM"],
 		title: "Lingo MM — အင်္ဂလိပ်စာကို မြန်မာလို အခမဲ့လေ့လာပါ (A1–C2)",
 		description:
-			"432 interactive CEFR lessons, 300 Daily Vocab packs (2,400 bilingual words), speaking shadowing, and a smart Placement Test — built for Myanmar learners.",
+			"A1 မှ C2 အထိ အခမဲ့ အင်္ဂလိပ်စာလေ့လာရေး App — မြန်မာလို ရှင်းပြချက်များ၊ သင်ခန်းစာ ၄၃၂ ခု၊ နေ့စဉ်ဝေါဟာရ ၂,၄၀၀ လုံးနှင့် အဆင့်စစ် Placement Test ဖြင့် နေ့စဉ်လေ့လာလိုက်ပါ။",
 		images: [
 			{
 				url: "/images/og-cover.png",
@@ -81,9 +80,9 @@ export const metadata: Metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Lingo MM — Free Bilingual English Learning (A1–C2)",
+		title: "Lingo MM — အင်္ဂလိပ်စာကို မြန်မာလို အခမဲ့လေ့လာပါ (A1–C2)",
 		description:
-			"432 lessons, 2,400 daily bilingual vocab words, speaking practice & smart Placement Test for Myanmar learners.",
+			"A1 မှ C2 အထိ အခမဲ့ အင်္ဂလိပ်စာလေ့လာရေး App — မြန်မာလို ရှင်းပြချက်များ၊ သင်ခန်းစာ ၄၃၂ ခု၊ နေ့စဉ်ဝေါဟာရ ၂,၄၀၀ လုံးနှင့် အဆင့်စစ် Placement Test ဖြင့် နေ့စဉ်လေ့လာလိုက်ပါ။",
 		images: ["/images/og-cover.png"],
 	},
 	manifest: "/manifest.webmanifest",
@@ -157,7 +156,7 @@ export default function RootLayout({
 								priceCurrency: "USD",
 							},
 							description:
-								"Bilingual English learning platform (CEFR A1–C2) with 432 lessons, 300 Daily Vocab packs, and a 4-skill placement test for Myanmar learners.",
+								"မြန်မာလို ရှင်းလင်းလွယ်ကူစွာ အင်္ဂလိပ်စာ A1 မှ C2 အထိ အခမဲ့လေ့လာပါ — သင်ခန်းစာ ၄၃၂ ခု၊ နေ့စဉ်ဝေါဟာရ ၂,၄၀၀ လုံး၊ Speaking လေ့ကျင့်ခန်းနှင့် အဆင့်စစ်စာမေးပွဲတို့ ပါဝင်ပါသည်။",
 						}),
 					}}
 				/>
