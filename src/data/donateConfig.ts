@@ -16,7 +16,7 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
 	{
 		id: "kbzpay",
 		name: "KBZPay",
-		accountName: "Lingo MM Team",
+		accountName: "Sai Ye Wint Aung",
 		accountNumber: "09-444-008-744",
 		qrImagePath: "/images/qr/kbzpay.JPG",
 		accentColor: "#0057B8",
@@ -25,7 +25,7 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
 	{
 		id: "wavepay",
 		name: "WavePay",
-		accountName: "Lingo MM Team",
+		accountName: "Sai Ye Wint Aung",
 		accountNumber: "09-444-008-744",
 		qrImagePath: "/images/qr/wavepay.PNG",
 		accentColor: "#D97706",

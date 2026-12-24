@@ -129,10 +129,10 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
                       isMyanmar ? "text-mm" : ""
                     }`}
                   >
-                    {isMyanmar ? "ကူညီပံ့ပိုးရန် · Support Us" : "Support Mingalar English"}
+                    {isMyanmar ? "ကူညီပံ့ပိုးရန် · Support Us" : "Support Lingo MM"}
                   </h2>
                   <p className="mt-1 text-xs leading-relaxed text-foreground-muted">
-                    Thank you for helping keep Mingalar English free and growing for Myanmar learners!
+                    Thank you for helping keep Lingo MM free and growing for Myanmar learners!
                   </p>
                   <p className="mt-0.5 text-xs text-foreground-muted text-mm">
                     မြန်မာလေ့လာသူများအတွက် အခမဲ့သင်ခန်းစာများ ဆက်လက်ဖန်တီးနိုင်ရန် ကူညီပံ့ပိုးပေးတဲ့အတွက် ကျေးဇူးအများကြီးတင်ပါတယ်။
